@@ -461,7 +461,7 @@
     <div class="field-row">
       <div class="field">
         <label>Puerto de destino</label>
-        <input type="text" id="so-puerto-destino" placeholder="Ej: Buenos Aires, Callao" />
+        <input type="text" id="so-puerto-destino" placeholder="Ej: Panama, Chile" />
       </div>
       <div class="field">
         <label>Fecha límite de embarque</label>
@@ -860,7 +860,7 @@ function generate() {
   const subj = `${tipo} ${cliente} ${categoria} ${temporada}`;
   document.getElementById('mail-subject').textContent = subj;
 
-  let mail = `Hola ${disBlauw || 'equipo de diseño'}, ¿cómo están?\n\nLes comparto el brief para el siguiente proyecto.\n`;
+  let mail = `Hola ${disBlauw || 'equipo de diseño'}, ¿cómo estas?\n\n Comparto el brief para el siguiente proyecto.\n`;
   mail += `\n────────────────────────────────\n${categoria} · ${producto} · ${cliente} · ${temporada}\n────────────────────────────────\n`;
   mail += `\nTipo:       ${tipo}\nPrioridad:  ${prioridad}\n`;
   mail += `\n📝 QUÉ HAY QUE HACER\n${resumen}\n`;
